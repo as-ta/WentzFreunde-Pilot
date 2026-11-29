@@ -41,9 +41,17 @@ namespace WentzFreunde_Pilot.BussinesLogic
 
             XmlSerializer serializer = new XmlSerializer(typeof(List<Data.Member>));
 
-            using FileStream stream = new FileStream(DateiPfad, FileMode.Create);
-
-            serializer.Serialize(stream, mitglieder);
+            string temp = DateiPfad + ".tmp";
+            try
+            {
+                using (FileStream stream = new FileStream(temp, FileMode.Create))
+                    serializer.Serialize(stream, mitglieder);
+                File.Move(temp, DateiPfad, true);
+            }
+            finally
+            {
+                if (File.Exists(temp)) File.Delete(temp);
+            }
         }
 
         public static string GetDateiPfad()

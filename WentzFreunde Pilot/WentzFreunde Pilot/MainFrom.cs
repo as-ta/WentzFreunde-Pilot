@@ -22,6 +22,8 @@ namespace WentzFreunde_Pilot
         public FrmMain()
         {
             InitializeComponent();
+            InitialisiereBegruessungsmail();
+            InitialisiereMitgliederansicht();
         }
 
         private void FrmMain_Load(object sender, EventArgs e)
@@ -33,10 +35,10 @@ namespace WentzFreunde_Pilot
 
             //members = new BindingList<Data.Member>(geladeneMitglieder);
             members = new SortableBindingList<Data.Member>(
-                BussinesLogic.MemberSave.Laden()
+                geladeneMitglieder
             );
 
-            memberBindingSource.DataSource = members;
+            memberBindingSource.DataSource = mitgliederansicht;
 
 
             this.WindowState = FormWindowState.Maximized;
@@ -53,6 +55,7 @@ namespace WentzFreunde_Pilot
             gridMembers.AllowUserToDeleteRows = false;
             gridMembers.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             gridMembers.MultiSelect = false;
+            AktualisiereGrid();
         }
 
         private void toolStripStatusLabel1_Click(object sender, EventArgs e)
@@ -85,12 +88,14 @@ namespace WentzFreunde_Pilot
 
             using (formMember form = new formMember(neuesMitglied))
             {
+                form.KonfiguriereMailversand(emailConfig,
+                    entwurf => SpeichereMitglied(form.Mitglied, entwurf), neuesMitglied: true);
                 if (form.ShowDialog() == DialogResult.OK)
                 {
-                    members.Add(form.Mitglied);
-                    BussinesLogic.MemberSave.Speichern(members.ToList());
+                    SpeichereMitglied(form.Mitglied, form.Mitglied);
                 }
             }
+            AktualisiereGrid();
         }
 
         private void btnEdit_Click(object sender, EventArgs e)
@@ -108,13 +113,14 @@ namespace WentzFreunde_Pilot
 
             using (formMember form = new formMember(selected))
             {
+                form.KonfiguriereMailversand(emailConfig,
+                    entwurf => SpeichereMitglied(form.Mitglied, entwurf));
                 if (form.ShowDialog() == DialogResult.OK)
                 {
-                    // Wichtig: DataGridView aktualisieren
-                    BussinesLogic.MemberSave.Speichern(members.ToList());
-                    AktualisiereGrid();
+                    SpeichereMitglied(form.Mitglied, form.Mitglied);
                 }
             }
+            AktualisiereGrid();
         }
 
         private void btnDelete_Click(object sender, EventArgs e)
@@ -128,6 +134,9 @@ namespace WentzFreunde_Pilot
             Data.Member selected = gridMembers.CurrentRow.DataBoundItem as Data.Member;
 
             if (selected == null)
+                return;
+
+            if (!PruefeKuendigungsbestaetigungVorLoeschen(selected))
                 return;
 
             DialogResult result = MessageBox.Show(
@@ -258,7 +267,6 @@ namespace WentzFreunde_Pilot
                 }
 
                 BussinesLogic.MemberSave.Speichern(members.ToList());
-                AktualisiereGrid();
 
                 MessageBox.Show(
                     $"{importiert} Mitglieder wurden importiert.",
@@ -286,6 +294,7 @@ namespace WentzFreunde_Pilot
             finally
             {
                 progressStatus.Visible = false;
+                AktualisiereGrid();
             }
         }
 
@@ -335,6 +344,7 @@ namespace WentzFreunde_Pilot
             members.Clear();
 
             BussinesLogic.MemberSave.Speichern(members.ToList());
+            AktualisiereGrid();
 
             MessageBox.Show("Alle Mitglieder wurden gelöscht.");
         }
@@ -346,35 +356,13 @@ namespace WentzFreunde_Pilot
 
         private void txtSearch_TextChanged(object sender, EventArgs e)
         {
-            string suche = txtSearch.Text.Trim().ToLower();
-
-            if (string.IsNullOrWhiteSpace(suche))
-            {
-                memberBindingSource.DataSource = members;
-            }
-            else
-            {
-                var gefiltert = members
-                    .Where(m =>
-                        (m.Mitgliedernummer ?? "").ToLower().Contains(suche) ||
-                        (m.Name ?? "").ToLower().Contains(suche) ||
-                        (m.Vorname ?? "").ToLower().Contains(suche) ||
-                        (m.Wohnort ?? "").ToLower().Contains(suche) ||
-                        (m.Email ?? "").ToLower().Contains(suche) ||
-                        (m.IBAN ?? "").ToLower().Contains(suche))
-                    .ToList();
-
-                memberBindingSource.DataSource = gefiltert;
-            }
-
-            gridMembers.Refresh();
+            PlaneMitgliedersuche();
         }
 
         private void AktualisiereGrid()
         {
-            memberBindingSource.DataSource = null;
-            memberBindingSource.DataSource = members;
-            gridMembers.Refresh();
+            sucheTimer?.Stop();
+            AktualisiereMitgliederansicht();
         }
 
         private void sepaXMLExportierenToolStripMenuItem_Click(object sender, EventArgs e)
@@ -481,6 +469,10 @@ namespace WentzFreunde_Pilot
 
                 FuegeDateiZuZipHinzu(zip, mitgliederXml, "mitglieder.xml");
                 FuegeDateiZuZipHinzu(zip, sepaConfigXml, "sepa_config.xml");
+                if (File.Exists(BussinesLogic.BegruessungsmailConfigSave.GetDateiPfad()))
+                    FuegeDateiZuZipHinzu(zip, BussinesLogic.BegruessungsmailConfigSave.GetDateiPfad(), "begruessungsmail_config.xml");
+                if (File.Exists(BussinesLogic.BegruessungsmailConfigSave.GetDateiPfad(true)))
+                    FuegeDateiZuZipHinzu(zip, BussinesLogic.BegruessungsmailConfigSave.GetDateiPfad(true), "kuendigungsmail_config.xml");
 
                 MessageBox.Show(
                     "Die Datensicherung wurde erfolgreich erstellt:\n\n" + backupDatei,
@@ -555,15 +547,17 @@ namespace WentzFreunde_Pilot
                 // aktuelle Dateien überschreiben
                 mitgliederEntry.ExtractToFile(mitgliederXml, true);
                 sepaConfigEntry.ExtractToFile(sepaConfigXml, true);
+                zip.GetEntry("begruessungsmail_config.xml")?.ExtractToFile(
+                    BussinesLogic.BegruessungsmailConfigSave.GetDateiPfad(), true);
+                zip.GetEntry("kuendigungsmail_config.xml")?.ExtractToFile(
+                    BussinesLogic.BegruessungsmailConfigSave.GetDateiPfad(true), true);
 
                 // Daten neu laden
                 members = new SortableBindingList<Data.Member>(
                     BussinesLogic.MemberSave.Laden()
                 );
 
-                memberBindingSource.DataSource = members;
-                gridMembers.DataSource = memberBindingSource;
-                gridMembers.Refresh();
+                AktualisiereGrid();
 
                 sepaConfig = BussinesLogic.SepaConfigSave.Laden();
 

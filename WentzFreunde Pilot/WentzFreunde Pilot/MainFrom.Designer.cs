@@ -50,10 +50,12 @@
             datensicherungImportierenToolStripMenuItem = new ToolStripMenuItem();
             sonstigesToolStripMenuItem = new ToolStripMenuItem();
             einladungZurMitgliederversammlungToolStripMenuItem = new ToolStripMenuItem();
-            gridMembers = new DataGridView();
+            gridMembers = new BufferedDataGridView();
             lblSearch = new Label();
             txtSearch = new TextBox();
             sMPTZugangsdatenToolStripMenuItem = new ToolStripMenuItem();
+            begruessungsmailKonfigurierenToolStripMenuItem = new ToolStripMenuItem();
+            kuendigungsbestaetigungKonfigurierenToolStripMenuItem = new ToolStripMenuItem();
             statusMain.SuspendLayout();
             menMain.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)gridMembers).BeginInit();
@@ -175,7 +177,7 @@
             // 
             // einstellungenToolStripMenuItem
             // 
-            einstellungenToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { datenDesCreditorsToolStripMenuItem, sMPTZugangsdatenToolStripMenuItem, datensicherungToolStripMenuItem, datensicherungImportierenToolStripMenuItem });
+            einstellungenToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { datenDesCreditorsToolStripMenuItem, sMPTZugangsdatenToolStripMenuItem, begruessungsmailKonfigurierenToolStripMenuItem, kuendigungsbestaetigungKonfigurierenToolStripMenuItem, datensicherungToolStripMenuItem, datensicherungImportierenToolStripMenuItem });
             einstellungenToolStripMenuItem.Name = "einstellungenToolStripMenuItem";
             einstellungenToolStripMenuItem.Size = new Size(90, 22);
             einstellungenToolStripMenuItem.Text = "Einstellungen";
@@ -254,6 +256,18 @@
             sMPTZugangsdatenToolStripMenuItem.Size = new Size(222, 22);
             sMPTZugangsdatenToolStripMenuItem.Text = "SMPT Zugangsdaten";
             sMPTZugangsdatenToolStripMenuItem.Click += sMPTZugangsdatenToolStripMenuItem_Click;
+            //
+            // begruessungsmailKonfigurierenToolStripMenuItem
+            //
+            begruessungsmailKonfigurierenToolStripMenuItem.Name = "begruessungsmailKonfigurierenToolStripMenuItem";
+            begruessungsmailKonfigurierenToolStripMenuItem.Text = "Begrüßungsmail konfigurieren …";
+            begruessungsmailKonfigurierenToolStripMenuItem.Click += begruessungsmailKonfigurierenToolStripMenuItem_Click;
+            //
+            // kuendigungsbestaetigungKonfigurierenToolStripMenuItem
+            //
+            kuendigungsbestaetigungKonfigurierenToolStripMenuItem.Name = "kuendigungsbestaetigungKonfigurierenToolStripMenuItem";
+            kuendigungsbestaetigungKonfigurierenToolStripMenuItem.Text = "Kündigungsbestätigung konfigurieren …";
+            kuendigungsbestaetigungKonfigurierenToolStripMenuItem.Click += kuendigungsbestaetigungKonfigurierenToolStripMenuItem_Click;
             // 
             // FrmMain
             // 
@@ -307,5 +321,7 @@
         private ToolStripMenuItem sonstigesToolStripMenuItem;
         private ToolStripMenuItem einladungZurMitgliederversammlungToolStripMenuItem;
         private ToolStripMenuItem sMPTZugangsdatenToolStripMenuItem;
+        private ToolStripMenuItem begruessungsmailKonfigurierenToolStripMenuItem;
+        private ToolStripMenuItem kuendigungsbestaetigungKonfigurierenToolStripMenuItem;
     }
 }

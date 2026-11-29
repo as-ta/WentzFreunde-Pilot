@@ -63,3 +63,163 @@ D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\Debug\net8.0
 D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
 D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
 D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\WentzFreunde Pilot.exe
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\WentzFreunde Pilot.deps.json
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\WentzFreunde Pilot.runtimeconfig.json
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\WentzFreunde Pilot.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\WentzFreunde Pilot.pdb
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\BouncyCastle.Cryptography.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\ClosedXML.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\ClosedXML.Parser.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\DocumentFormat.OpenXml.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\DocumentFormat.OpenXml.Framework.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\ExcelNumberFormat.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\MailKit.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\Microsoft.Bcl.Cryptography.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\MimeKit.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\RBush.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\SixLabors.Fonts.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\System.Formats.Asn1.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\System.IO.Packaging.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\System.Security.Cryptography.Pkcs.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ColumnLayoutBuild\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\WentzFreunde Pilot.exe
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\WentzFreunde Pilot.deps.json
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\WentzFreunde Pilot.runtimeconfig.json
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\WentzFreunde Pilot.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\WentzFreunde Pilot.pdb
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\BouncyCastle.Cryptography.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\ClosedXML.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\ClosedXML.Parser.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\DocumentFormat.OpenXml.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\DocumentFormat.OpenXml.Framework.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\ExcelNumberFormat.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\MailKit.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\Microsoft.Bcl.Cryptography.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\MimeKit.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\RBush.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\SixLabors.Fonts.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\System.Formats.Asn1.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\System.IO.Packaging.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\System.Security.Cryptography.Pkcs.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\PerformanceReview\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\WentzFreunde Pilot.exe
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\WentzFreunde Pilot.deps.json
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\WentzFreunde Pilot.runtimeconfig.json
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\WentzFreunde Pilot.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\WentzFreunde Pilot.pdb
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\BouncyCastle.Cryptography.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\ClosedXML.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\ClosedXML.Parser.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\DocumentFormat.OpenXml.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\DocumentFormat.OpenXml.Framework.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\ExcelNumberFormat.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\MailKit.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\Microsoft.Bcl.Cryptography.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\MimeKit.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\RBush.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\SixLabors.Fonts.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\System.Formats.Asn1.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\System.IO.Packaging.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\System.Security.Cryptography.Pkcs.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\PerformanceBuild\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\WentzFreunde Pilot.exe
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\WentzFreunde Pilot.deps.json
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\WentzFreunde Pilot.runtimeconfig.json
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\WentzFreunde Pilot.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\WentzFreunde Pilot.pdb
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\BouncyCastle.Cryptography.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\ClosedXML.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\ClosedXML.Parser.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\DocumentFormat.OpenXml.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\DocumentFormat.OpenXml.Framework.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\ExcelNumberFormat.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\MailKit.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\Microsoft.Bcl.Cryptography.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\MimeKit.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\RBush.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\SixLabors.Fonts.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\System.Formats.Asn1.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\System.IO.Packaging.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\System.Security.Cryptography.Pkcs.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\ScrollBuild\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\WentzFreunde Pilot.exe
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\WentzFreunde Pilot.deps.json
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\WentzFreunde Pilot.runtimeconfig.json
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\WentzFreunde Pilot.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\WentzFreunde Pilot.pdb
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\BouncyCastle.Cryptography.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\ClosedXML.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\ClosedXML.Parser.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\DocumentFormat.OpenXml.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\DocumentFormat.OpenXml.Framework.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\ExcelNumberFormat.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\MailKit.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\Microsoft.Bcl.Cryptography.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\MimeKit.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\RBush.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\SixLabors.Fonts.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\System.Formats.Asn1.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\System.IO.Packaging.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\System.Security.Cryptography.Pkcs.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\obj\DetailMailBuild\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\WentzFreunde Pilot.exe
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\WentzFreunde Pilot.deps.json
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\WentzFreunde Pilot.runtimeconfig.json
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\WentzFreunde Pilot.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\WentzFreunde Pilot.pdb
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\BouncyCastle.Cryptography.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\ClosedXML.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\ClosedXML.Parser.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\DocumentFormat.OpenXml.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\DocumentFormat.OpenXml.Framework.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\ExcelNumberFormat.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\MailKit.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\Microsoft.Bcl.Cryptography.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\MimeKit.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\RBush.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\SixLabors.Fonts.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\System.Formats.Asn1.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\System.IO.Packaging.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\System.Security.Cryptography.Pkcs.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\DetailMailReview\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\WentzFreunde Pilot.exe
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\WentzFreunde Pilot.deps.json
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\WentzFreunde Pilot.runtimeconfig.json
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\WentzFreunde Pilot.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\WentzFreunde Pilot.pdb
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\BouncyCastle.Cryptography.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\ClosedXML.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\ClosedXML.Parser.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\DocumentFormat.OpenXml.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\DocumentFormat.OpenXml.Framework.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\ExcelNumberFormat.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\MailKit.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\Microsoft.Bcl.Cryptography.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\MimeKit.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\RBush.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\SixLabors.Fonts.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\System.Formats.Asn1.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\System.IO.Packaging.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\System.Security.Cryptography.Pkcs.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineReview\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\WentzFreunde Pilot.exe
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\WentzFreunde Pilot.deps.json
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\WentzFreunde Pilot.runtimeconfig.json
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\WentzFreunde Pilot.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\WentzFreunde Pilot.pdb
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\BouncyCastle.Cryptography.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\ClosedXML.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\ClosedXML.Parser.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\DocumentFormat.OpenXml.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\DocumentFormat.OpenXml.Framework.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\ExcelNumberFormat.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\MailKit.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\Microsoft.Bcl.Cryptography.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\MimeKit.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\RBush.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\SixLabors.Fonts.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\System.Formats.Asn1.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\System.IO.Packaging.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\System.Security.Cryptography.Pkcs.dll
+D:\GIT\WentzFreunde-Pilot\WentzFreunde Pilot\WentzFreunde Pilot\bin\NewlineProbe\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll

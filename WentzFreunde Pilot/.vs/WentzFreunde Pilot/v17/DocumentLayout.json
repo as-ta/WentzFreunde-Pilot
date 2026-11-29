@@ -3,6 +3,26 @@
   "WorkspaceRootPath": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|d:\\git\\wentzfreunde-pilot\\wentzfreunde pilot\\wentzfreunde pilot\\mainfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|solutionrelative:wentzfreunde pilot\\mainfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|d:\\git\\wentzfreunde-pilot\\wentzfreunde pilot\\wentzfreunde pilot\\mainfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|solutionrelative:wentzfreunde pilot\\mainfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|d:\\git\\wentzfreunde-pilot\\wentzfreunde pilot\\wentzfreunde pilot\\bussineslogic\\emailversandprotokoll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|solutionrelative:wentzfreunde pilot\\bussineslogic\\emailversandprotokoll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|d:\\git\\wentzfreunde-pilot\\wentzfreunde pilot\\wentzfreunde pilot\\bussineslogic\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|solutionrelative:wentzfreunde pilot\\bussineslogic\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|d:\\git\\wentzfreunde-pilot\\wentzfreunde pilot\\wentzfreunde pilot\\bussineslogic\\emailconfigsave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|solutionrelative:wentzfreunde pilot\\bussineslogic\\emailconfigsave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|d:\\git\\wentzfreunde-pilot\\wentzfreunde pilot\\wentzfreunde pilot\\emaileinladungform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|solutionrelative:wentzfreunde pilot\\emaileinladungform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -15,32 +35,12 @@
       "RelativeMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|solutionrelative:wentzfreunde pilot\\sepaconfigform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|d:\\git\\wentzfreunde-pilot\\wentzfreunde pilot\\wentzfreunde pilot\\bussineslogic\\emailversandprotokoll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|solutionrelative:wentzfreunde pilot\\bussineslogic\\emailversandprotokoll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|d:\\git\\wentzfreunde-pilot\\wentzfreunde pilot\\wentzfreunde pilot\\bussineslogic\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|solutionrelative:wentzfreunde pilot\\bussineslogic\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\wentzfreunde pilot\\mainfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|solutionrelative:wentzfreunde pilot\\mainfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|d:\\git\\wentzfreunde-pilot\\wentzfreunde pilot\\wentzfreunde pilot\\mainfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|solutionrelative:wentzfreunde pilot\\mainfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|d:\\git\\wentzfreunde-pilot\\wentzfreunde pilot\\wentzfreunde pilot\\emailconfigform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|solutionrelative:wentzfreunde pilot\\emailconfigform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\wentzfreunde pilot\\emailconfigform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|solutionrelative:wentzfreunde pilot\\emailconfigform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|d:\\git\\wentzfreunde-pilot\\wentzfreunde pilot\\wentzfreunde pilot\\bussineslogic\\emailconfigsave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|solutionrelative:wentzfreunde pilot\\bussineslogic\\emailconfigsave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6344A292-23F2-4449-A93C-92112E685629}|WentzFreunde Pilot\\WentzFreunde Pilot.csproj|d:\\git\\wentzfreunde-pilot\\wentzfreunde pilot\\wentzfreunde pilot\\data\\emailconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -110,35 +110,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "EmailVersandProtokoll.cs",
-              "DocumentMoniker": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\BussinesLogic\\EmailVersandProtokoll.cs",
-              "RelativeDocumentMoniker": "WentzFreunde Pilot\\BussinesLogic\\EmailVersandProtokoll.cs",
-              "ToolTip": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\BussinesLogic\\EmailVersandProtokoll.cs",
-              "RelativeToolTip": "WentzFreunde Pilot\\BussinesLogic\\EmailVersandProtokoll.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAgwDMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-06T09:23:09.396Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "EmailService.cs",
-              "DocumentMoniker": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\BussinesLogic\\EmailService.cs",
-              "RelativeDocumentMoniker": "WentzFreunde Pilot\\BussinesLogic\\EmailService.cs",
-              "ToolTip": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\BussinesLogic\\EmailService.cs",
-              "RelativeToolTip": "WentzFreunde Pilot\\BussinesLogic\\EmailService.cs",
-              "ViewState": "AgIAADsAAAAAAAAAAAAAwEMAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-06T08:29:23.898Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
               "Title": "EmailConfigSave.cs",
               "DocumentMoniker": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\BussinesLogic\\EmailConfigSave.cs",
               "RelativeDocumentMoniker": "WentzFreunde Pilot\\BussinesLogic\\EmailConfigSave.cs",
@@ -150,20 +126,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "EmailEinladungForm.cs",
-              "DocumentMoniker": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\EmailEinladungForm.cs",
-              "RelativeDocumentMoniker": "WentzFreunde Pilot\\EmailEinladungForm.cs",
-              "ToolTip": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\EmailEinladungForm.cs",
-              "RelativeToolTip": "WentzFreunde Pilot\\EmailEinladungForm.cs",
-              "ViewState": "AgIAAHUAAAAAAAAAAIAwwIkAAAAOAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\BussinesLogic\\EmailService.cs",
+              "RelativeDocumentMoniker": "WentzFreunde Pilot\\BussinesLogic\\EmailService.cs",
+              "ToolTip": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\BussinesLogic\\EmailService.cs",
+              "RelativeToolTip": "WentzFreunde Pilot\\BussinesLogic\\EmailService.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAwEMAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-05T14:18:30.358Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-06T08:29:23.898Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 2,
+              "Title": "EmailVersandProtokoll.cs",
+              "DocumentMoniker": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\BussinesLogic\\EmailVersandProtokoll.cs",
+              "RelativeDocumentMoniker": "WentzFreunde Pilot\\BussinesLogic\\EmailVersandProtokoll.cs",
+              "ToolTip": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\BussinesLogic\\EmailVersandProtokoll.cs",
+              "RelativeToolTip": "WentzFreunde Pilot\\BussinesLogic\\EmailVersandProtokoll.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T09:23:09.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "MainFrom.cs",
               "DocumentMoniker": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\MainFrom.cs",
               "RelativeDocumentMoniker": "WentzFreunde Pilot\\MainFrom.cs",
@@ -176,42 +163,54 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "SepaConfigForm.cs [Entwurf]",
-              "DocumentMoniker": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\SepaConfigForm.cs",
-              "RelativeDocumentMoniker": "WentzFreunde Pilot\\SepaConfigForm.cs",
-              "ToolTip": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\SepaConfigForm.cs [Entwurf]",
-              "RelativeToolTip": "WentzFreunde Pilot\\SepaConfigForm.cs [Entwurf]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-03T22:13:54.822Z",
-              "EditorCaption": " [Entwurf]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "EmailEinladungForm.cs [Entwurf]",
-              "DocumentMoniker": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\EmailEinladungForm.cs",
-              "RelativeDocumentMoniker": "WentzFreunde Pilot\\EmailEinladungForm.cs",
-              "ToolTip": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\EmailEinladungForm.cs [Entwurf]",
-              "RelativeToolTip": "WentzFreunde Pilot\\EmailEinladungForm.cs [Entwurf]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-05T14:18:27.55Z",
-              "EditorCaption": " [Entwurf]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "MainFrom.cs [Entwurf]",
               "DocumentMoniker": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\MainFrom.cs",
               "RelativeDocumentMoniker": "WentzFreunde Pilot\\MainFrom.cs",
               "ToolTip": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\MainFrom.cs [Entwurf]",
               "RelativeToolTip": "WentzFreunde Pilot\\MainFrom.cs [Entwurf]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-23T08:15:38.152Z"
+              "WhenOpened": "2026-09-23T08:15:38.152Z",
+              "EditorCaption": " [Entwurf]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmailEinladungForm.cs",
+              "DocumentMoniker": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\EmailEinladungForm.cs",
+              "RelativeDocumentMoniker": "WentzFreunde Pilot\\EmailEinladungForm.cs",
+              "ToolTip": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\EmailEinladungForm.cs",
+              "RelativeToolTip": "WentzFreunde Pilot\\EmailEinladungForm.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAIAwwH4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-05T14:18:30.358Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "SepaConfigForm.cs [Entwurf]",
+              "DocumentMoniker": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\SepaConfigForm.cs",
+              "RelativeDocumentMoniker": "WentzFreunde Pilot\\SepaConfigForm.cs",
+              "ToolTip": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\SepaConfigForm.cs [Entwurf]",
+              "RelativeToolTip": "WentzFreunde Pilot\\SepaConfigForm.cs [Entwurf]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T22:13:54.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmailEinladungForm.cs [Entwurf]",
+              "DocumentMoniker": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\EmailEinladungForm.cs",
+              "RelativeDocumentMoniker": "WentzFreunde Pilot\\EmailEinladungForm.cs",
+              "ToolTip": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\EmailEinladungForm.cs [Entwurf]",
+              "RelativeToolTip": "WentzFreunde Pilot\\EmailEinladungForm.cs [Entwurf]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-05T14:18:27.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "EmailConfigForm.cs",
               "DocumentMoniker": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\EmailConfigForm.cs",
               "RelativeDocumentMoniker": "WentzFreunde Pilot\\EmailConfigForm.cs",
@@ -236,7 +235,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "EmailConfigForm.cs [Entwurf]",
               "DocumentMoniker": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\EmailConfigForm.cs",
               "RelativeDocumentMoniker": "WentzFreunde Pilot\\EmailConfigForm.cs",
@@ -254,7 +253,8 @@
               "ToolTip": "D:\\GIT\\WentzFreunde-Pilot\\WentzFreunde Pilot\\WentzFreunde Pilot\\MainFrom.resx",
               "RelativeToolTip": "WentzFreunde Pilot\\MainFrom.resx",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
-              "WhenOpened": "2026-09-23T08:15:35.131Z"
+              "WhenOpened": "2026-09-23T08:15:35.131Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -338,7 +338,8 @@
               "RelativeToolTip": "WentzFreunde Pilot\\MainFrom.Designer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-03T19:57:13.238Z"
+              "WhenOpened": "2026-05-03T19:57:13.238Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -385,8 +386,7 @@
               "RelativeToolTip": "WentzFreunde Pilot\\SepaConfigForm.Designer.cs",
               "ViewState": "AgIAABYAAAAAAAAAAAAnwBYAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-03T22:18:30.241Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-03T22:18:30.241Z"
             },
             {
               "$type": "Document",

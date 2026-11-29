@@ -8,6 +8,15 @@ namespace WentzFreunde_Pilot.Data
 {
     public class Member
     {
+        [System.ComponentModel.Browsable(false)]
+        public DateTime? ErstelltAm { get; set; }
+
+        [System.ComponentModel.DisplayName("Begrüßungsmail gesendet am")]
+        public DateTime? BegruessungsmailGesendetAm { get; set; }
+
+        [System.ComponentModel.Browsable(false)]
+        public DateTime? KuendigungsbestaetigungGesendetAm { get; set; }
+
         public string Mitgliedernummer { get; set; } = "";
         public string Anrede { get; set; } = "";
         public string Anrede2 { get; set; } = "";

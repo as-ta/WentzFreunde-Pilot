@@ -18,6 +18,18 @@ namespace WentzFreunde_Pilot.BussinesLogic
             string nachricht,
             string anhangDatei = "")
         {
+            await SendeEinzelmailAsync(config, passwort, testEmpfaenger, betreff, nachricht, anhangDatei);
+        }
+
+        public static async Task SendeEinzelmailAsync(
+            EmailConfig config,
+            string passwort,
+            string empfaenger,
+            string betreff,
+            string nachricht,
+            string anhangDatei = "",
+            string bccAdresse = "")
+        {
             var message = new MimeMessage();
 
             // Absender
@@ -26,11 +38,14 @@ namespace WentzFreunde_Pilot.BussinesLogic
                     config.AbsenderName,
                     config.AbsenderAdresse));
 
-            // Testempfänger - genau EINE Adresse!
+            // Genau eine direkte Empfängeradresse.
             message.To.Add(
-                MailboxAddress.Parse(testEmpfaenger));
+                MailboxAddress.Parse(empfaenger));
 
             message.Subject = betreff;
+
+            if (!string.IsNullOrWhiteSpace(bccAdresse))
+                message.Bcc.Add(MailboxAddress.Parse(bccAdresse.Trim()));
 
             var bodyBuilder = new BodyBuilder
             {
@@ -64,7 +79,16 @@ namespace WentzFreunde_Pilot.BussinesLogic
 
             await client.SendAsync(message);
 
-            await client.DisconnectAsync(true);
+            // Nach erfolgreicher SMTP-Annahme darf ein Fehler beim Abmelden
+            // keinen erneuten Versand derselben Mail auslösen.
+            try
+            {
+                await client.DisconnectAsync(true);
+            }
+            catch (Exception)
+            {
+                // Dispose schließt die Verbindung; die Nachricht ist bereits angenommen.
+            }
         }
 
         public static async Task SendeBatchesAsync(

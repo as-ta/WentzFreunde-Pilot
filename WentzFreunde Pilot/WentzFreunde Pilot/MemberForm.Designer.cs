@@ -126,6 +126,9 @@ namespace WentzFreunde_Pilot
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(formMember));
             btnAbbrechen = new Button();
             btnOK = new Button();
+            btnBegruessungsmail = new Button();
+            btnKuendigungsmail = new Button();
+            lblMailSpeichern = new Label();
             grpPersonal = new GroupBox();
             lblAnrede2 = new Label();
             lblAnrede = new Label();
@@ -175,7 +178,7 @@ namespace WentzFreunde_Pilot
             // btnAbbrechen
             // 
             btnAbbrechen.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
-            btnAbbrechen.Location = new Point(958, 832);
+            btnAbbrechen.Location = new Point(958, 880);
             btnAbbrechen.Margin = new Padding(4, 2, 4, 2);
             btnAbbrechen.Name = "btnAbbrechen";
             btnAbbrechen.Size = new Size(150, 47);
@@ -187,7 +190,7 @@ namespace WentzFreunde_Pilot
             // btnOK
             // 
             btnOK.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
-            btnOK.Location = new Point(1131, 832);
+            btnOK.Location = new Point(1131, 880);
             btnOK.Margin = new Padding(4, 2, 4, 2);
             btnOK.Name = "btnOK";
             btnOK.Size = new Size(264, 47);
@@ -195,6 +198,28 @@ namespace WentzFreunde_Pilot
             btnOK.Text = "Mitglied speichern";
             btnOK.UseVisualStyleBackColor = true;
             btnOK.Click += btnOK_Click;
+            btnBegruessungsmail.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            btnBegruessungsmail.Location = new Point(310, 880);
+            btnBegruessungsmail.Size = new Size(265, 47);
+            btnBegruessungsmail.Name = "btnBegruessungsmail";
+            btnBegruessungsmail.Text = "Begrüßungsmail …";
+            btnBegruessungsmail.TabIndex = 22;
+            btnBegruessungsmail.Visible = false;
+            btnBegruessungsmail.UseVisualStyleBackColor = true;
+            btnKuendigungsmail.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            btnKuendigungsmail.Location = new Point(585, 880);
+            btnKuendigungsmail.Size = new Size(355, 47);
+            btnKuendigungsmail.Name = "btnKuendigungsmail";
+            btnKuendigungsmail.Text = "Kündigungsbestätigung …";
+            btnKuendigungsmail.TabIndex = 23;
+            btnKuendigungsmail.Visible = false;
+            btnKuendigungsmail.UseVisualStyleBackColor = true;
+            lblMailSpeichern.AutoSize = true;
+            lblMailSpeichern.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            lblMailSpeichern.Location = new Point(22, 834);
+            lblMailSpeichern.Name = "lblMailSpeichern";
+            lblMailSpeichern.Text = "Die Mitgliedsdaten werden vor dem Öffnen eines Mailentwurfs gespeichert.";
+            lblMailSpeichern.Visible = false;
             // 
             // grpPersonal
             // 
@@ -654,7 +679,7 @@ namespace WentzFreunde_Pilot
             chbMitarbeit.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             chbMitarbeit.AutoSize = true;
             chbMitarbeit.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            chbMitarbeit.Location = new Point(22, 838);
+            chbMitarbeit.Location = new Point(22, 886);
             chbMitarbeit.Margin = new Padding(4, 2, 4, 2);
             chbMitarbeit.Name = "chbMitarbeit";
             chbMitarbeit.Size = new Size(270, 36);
@@ -666,7 +691,7 @@ namespace WentzFreunde_Pilot
             // 
             AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1415, 894);
+            ClientSize = new Size(1415, 942);
             Controls.Add(chbMitarbeit);
             Controls.Add(lblEuro);
             Controls.Add(txtMitgliedsbeitrag);
@@ -677,12 +702,15 @@ namespace WentzFreunde_Pilot
             Controls.Add(grpPersonal);
             Controls.Add(btnOK);
             Controls.Add(btnAbbrechen);
+            Controls.Add(btnBegruessungsmail);
+            Controls.Add(btnKuendigungsmail);
+            Controls.Add(lblMailSpeichern);
             Icon = (Icon)resources.GetObject("$this.Icon");
             Margin = new Padding(4, 2, 4, 2);
             MaximizeBox = false;
-            MaximumSize = new Size(1441, 965);
+            MaximumSize = new Size(1441, 1013);
             MinimizeBox = false;
-            MinimumSize = new Size(1441, 965);
+            MinimumSize = new Size(1441, 1013);
             Name = "formMember";
             Text = "Wentzinger Freund";
             Load += formMember_Load;
@@ -697,6 +725,9 @@ namespace WentzFreunde_Pilot
         #endregion
         private Button btnAbbrechen;
         private Button btnOK;
+        private Button btnBegruessungsmail;
+        private Button btnKuendigungsmail;
+        private Label lblMailSpeichern;
         private GroupBox grpPersonal;
         private Label lblVorname;
         private TextBox txtVorname;
